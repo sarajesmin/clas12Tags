@@ -31,7 +31,9 @@
 /// \author \n S. Procureur, G. Charles, M. Ungaro
 /// \author mail: sebastien.procureur@cea.fr, gabriel.charles@cea.fr, ungaro@jlab.org\n\n\n
 
+
 class uRwell_HitProcess : public HitProcess
+
 {
 public:
 	
@@ -69,3 +71,4 @@ private:
 };
 
 #endif
+
